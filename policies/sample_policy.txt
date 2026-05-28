@@ -1,0 +1,7 @@
+Data Security Policy
+
+The organization protects user data and maintains employee access control.
+
+Software updates are periodically installed.
+
+Basic monitoring mechanisms are implemented.

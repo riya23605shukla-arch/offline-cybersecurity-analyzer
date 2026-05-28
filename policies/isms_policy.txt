@@ -1,0 +1,7 @@
+Information Security Management Policy
+
+The organization protects confidential business data through employee authentication and access control systems.
+
+User passwords must be changed periodically.
+
+Basic monitoring of network activity is performed.

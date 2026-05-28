@@ -1,0 +1,7 @@
+Patch Management Policy
+
+The IT department installs software patches regularly on organizational systems.
+
+Critical vulnerabilities are prioritized for updates.
+
+Basic logging mechanisms are enabled.

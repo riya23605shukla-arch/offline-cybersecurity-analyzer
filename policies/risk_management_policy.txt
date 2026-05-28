@@ -1,0 +1,7 @@
+Risk Management Policy
+
+The organization performs periodic cybersecurity risk assessments.
+
+Identified risks are documented and reviewed by management.
+
+Security incidents are reported to administrators.
